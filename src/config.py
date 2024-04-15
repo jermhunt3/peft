@@ -4,3 +4,5 @@
 # Update documentation to reflect the new API and usage examples
 
 # Add a small delay between retries to avoid thundering herd
+
+# Implement retry logic for the API client when the remote returns 5xx
