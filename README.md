@@ -191,3 +191,5 @@ To use 🤗 PEFT in your publication, please cite it by using the following BibT
 ```
 
 - Adjust the threshold so we only log when it's actually an issue
+
+- Improve the error recovery when the database connection is lost
