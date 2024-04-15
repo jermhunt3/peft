@@ -6,3 +6,6 @@
 
 ## 2024-04-12
 - Support config reload without restart via SIGHUP or file watch
+
+## 2024-04-15
+- Fix the off-by-one error in the date range iterator
