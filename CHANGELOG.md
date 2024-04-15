@@ -9,3 +9,6 @@
 
 ## 2024-04-15
 - Fix the off-by-one error in the date range iterator
+
+## 2024-04-15
+- Bump the version and tag the release in the repo
