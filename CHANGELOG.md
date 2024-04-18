@@ -12,3 +12,6 @@
 
 ## 2024-04-15
 - Bump the version and tag the release in the repo
+
+## 2024-04-18
+- Refactor config loading into a separate module for better testability
