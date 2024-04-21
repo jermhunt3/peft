@@ -12,3 +12,5 @@
 # Adjust the queue size to prevent drops under burst traffic
 
 # Support loading config from multiple files with later overriding earlier
+
+# Handle the case when the config file exists but is not readable

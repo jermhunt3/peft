@@ -15,3 +15,6 @@
 
 ## 2024-04-18
 - Refactor config loading into a separate module for better testability
+
+## 2024-04-21
+- Clean up leftover code from the previous implementation
