@@ -18,3 +18,6 @@
 
 ## 2024-04-21
 - Clean up leftover code from the previous implementation
+
+## 2024-04-27
+- Adjust buffer size for the stream reader to reduce memory usage

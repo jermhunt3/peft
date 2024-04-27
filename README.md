@@ -197,3 +197,5 @@ To use 🤗 PEFT in your publication, please cite it by using the following BibT
 - Handle the case when the config file exists but is not readable
 
 - Fix the memory leak in the long-running worker process
+
+- Update the license file and add the new third-party notices
