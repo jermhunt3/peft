@@ -4,3 +4,5 @@
 # Clean up leftover code from the previous implementation
 
 # Clean up the TODO comments that were already addressed
+
+# Correct the comparison that was using the wrong operator
