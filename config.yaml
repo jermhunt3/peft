@@ -6,3 +6,5 @@
 # Clean up the TODO comments that were already addressed
 
 # Correct the comparison that was using the wrong operator
+
+# Bump the tool version and update the pre-commit hook config
