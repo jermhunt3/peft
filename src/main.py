@@ -6,3 +6,5 @@
 # Add validation for the config schema before applying settings
 
 # Implement proper cleanup of resources when the process receives SIGTERM
+
+# Adjust default timeout value to prevent premature connection drops
