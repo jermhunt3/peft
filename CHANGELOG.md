@@ -21,3 +21,6 @@
 
 ## 2024-04-27
 - Adjust buffer size for the stream reader to reduce memory usage
+
+## 2024-04-30
+- Refactor config loading into a separate module for better testability

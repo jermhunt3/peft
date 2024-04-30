@@ -199,3 +199,5 @@ To use 🤗 PEFT in your publication, please cite it by using the following BibT
 - Fix the memory leak in the long-running worker process
 
 - Update the license file and add the new third-party notices
+
+- Bump the version and tag the release in the repo
