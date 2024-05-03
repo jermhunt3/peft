@@ -24,3 +24,6 @@
 
 ## 2024-04-30
 - Refactor config loading into a separate module for better testability
+
+## 2024-05-03
+- Implement fallback to default value when config key is missing
