@@ -27,3 +27,6 @@
 
 ## 2024-05-03
 - Implement fallback to default value when config key is missing
+
+## 2024-05-06
+- Correct the comparison that was using the wrong operator
