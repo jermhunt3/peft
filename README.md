@@ -203,3 +203,5 @@ To use 🤗 PEFT in your publication, please cite it by using the following BibT
 - Bump the version and tag the release in the repo
 
 - Improve test coverage for the helpers module to above 90%
+
+- Bump the tool version and update the pre-commit hook config

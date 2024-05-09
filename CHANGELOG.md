@@ -30,3 +30,6 @@
 
 ## 2024-05-06
 - Correct the comparison that was using the wrong operator
+
+## 2024-05-09
+- Remove hardcoded credentials and move to env-based configuration
