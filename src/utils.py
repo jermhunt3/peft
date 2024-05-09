@@ -10,3 +10,5 @@
 # Adjust the default concurrency limit based on load test results
 
 # Support loading config from multiple files with later overriding earlier
+
+# Simplify the validation flow by reusing the same schema
