@@ -201,3 +201,5 @@ To use 🤗 PEFT in your publication, please cite it by using the following BibT
 - Update the license file and add the new third-party notices
 
 - Bump the version and tag the release in the repo
+
+- Improve test coverage for the helpers module to above 90%
