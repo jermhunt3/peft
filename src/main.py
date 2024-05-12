@@ -8,3 +8,5 @@
 # Implement proper cleanup of resources when the process receives SIGTERM
 
 # Adjust default timeout value to prevent premature connection drops
+
+# Remove obsolete workaround now that the upstream bug is fixed
