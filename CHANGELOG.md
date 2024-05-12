@@ -33,3 +33,6 @@
 
 ## 2024-05-09
 - Remove hardcoded credentials and move to env-based configuration
+
+## 2024-05-12
+- Refactor the client to use async context manager for the session

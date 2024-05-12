@@ -12,3 +12,5 @@
 # Support loading config from multiple files with later overriding earlier
 
 # Simplify the validation flow by reusing the same schema
+
+# Fix the ordering of middleware so auth runs before the handler
