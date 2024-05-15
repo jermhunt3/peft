@@ -22,3 +22,5 @@
 # Add proper error handling for invalid config so the app doesn't crash on startup
 
 # Fix issue where empty input was not validated before passing to the parser
+
+# Implement proper backoff with jitter for the retry logic

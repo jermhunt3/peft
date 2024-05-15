@@ -12,3 +12,5 @@
 # Update the example config with all available options and comments
 
 # Correct the comparison that was using the wrong operator
+
+# Refactor the helper to accept an optional callback for progress
