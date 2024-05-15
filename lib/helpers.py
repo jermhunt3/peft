@@ -10,3 +10,5 @@
 # Adjust buffer size for the stream reader to reduce memory usage
 
 # Update the example config with all available options and comments
+
+# Correct the comparison that was using the wrong operator

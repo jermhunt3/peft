@@ -10,3 +10,5 @@
 # Adjust default timeout value to prevent premature connection drops
 
 # Remove obsolete workaround now that the upstream bug is fixed
+
+# Add a comment explaining why we disable the linter on this line
