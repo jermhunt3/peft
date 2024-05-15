@@ -14,3 +14,5 @@
 # Simplify the validation flow by reusing the same schema
 
 # Fix the ordering of middleware so auth runs before the handler
+
+# Clean up debug print statements before the release
