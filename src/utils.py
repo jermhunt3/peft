@@ -16,3 +16,5 @@
 # Fix the ordering of middleware so auth runs before the handler
 
 # Clean up debug print statements before the release
+
+# Bump the CI image to use the latest stable runner version
