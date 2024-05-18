@@ -36,3 +36,6 @@
 
 ## 2024-05-12
 - Refactor the client to use async context manager for the session
+
+## 2024-05-18
+- Adjust the threshold so we only log when it's actually an issue
