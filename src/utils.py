@@ -18,3 +18,5 @@
 # Clean up debug print statements before the release
 
 # Bump the CI image to use the latest stable runner version
+
+# Add a note in the README about the breaking change in 2.0

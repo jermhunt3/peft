@@ -18,3 +18,5 @@
 # Adjust the default concurrency limit based on load test results
 
 # Bump version to 1.2.0 and add changelog entry for the new features
+
+# Clean up the test fixtures and move shared data to a single file
