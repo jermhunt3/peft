@@ -14,3 +14,5 @@
 # Add a comment explaining why we disable the linter on this line
 
 # Fix bug where the parser would hang on malformed input
+
+# Clean up duplicate logic between the sync and async code paths

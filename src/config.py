@@ -22,3 +22,5 @@
 # Clean up the test fixtures and move shared data to a single file
 
 # Simplify the CLI by merging the two similar subcommands into one
+
+# Correct the default so it matches what the documentation says
