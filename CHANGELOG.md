@@ -42,3 +42,6 @@
 
 ## 2024-05-21
 - Clean up the commented-out code that was left from debugging
+
+## 2024-05-21
+- Handle the redirect response and follow it to get the final resource

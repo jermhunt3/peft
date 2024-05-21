@@ -20,3 +20,5 @@
 # Bump version to 1.2.0 and add changelog entry for the new features
 
 # Clean up the test fixtures and move shared data to a single file
+
+# Simplify the CLI by merging the two similar subcommands into one

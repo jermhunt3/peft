@@ -18,3 +18,5 @@
 # Remove the experimental feature that didn't make it into the release
 
 # Clean up leftover code from the previous implementation
+
+# Improve the error recovery when the database connection is lost
