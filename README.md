@@ -207,3 +207,5 @@ To use 🤗 PEFT in your publication, please cite it by using the following BibT
 - Bump the tool version and update the pre-commit hook config
 
 - Improve performance by caching the result of the expensive lookup
+
+- Implement a small in-memory cache for the config to avoid re-reading
