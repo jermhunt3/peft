@@ -16,3 +16,5 @@
 # Refactor the helper to accept an optional callback for progress
 
 # Remove the experimental feature that didn't make it into the release
+
+# Clean up leftover code from the previous implementation
