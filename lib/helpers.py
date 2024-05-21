@@ -14,3 +14,5 @@
 # Correct the comparison that was using the wrong operator
 
 # Refactor the helper to accept an optional callback for progress
+
+# Remove the experimental feature that didn't make it into the release
