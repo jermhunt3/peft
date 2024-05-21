@@ -39,3 +39,6 @@
 
 ## 2024-05-18
 - Adjust the threshold so we only log when it's actually an issue
+
+## 2024-05-21
+- Clean up the commented-out code that was left from debugging

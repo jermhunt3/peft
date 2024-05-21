@@ -209,3 +209,5 @@ To use 🤗 PEFT in your publication, please cite it by using the following BibT
 - Improve performance by caching the result of the expensive lookup
 
 - Implement a small in-memory cache for the config to avoid re-reading
+
+- Handle the redirect response and follow it to get the final resource
