@@ -30,3 +30,5 @@
 # Support passing options through the config file as well as CLI
 
 # Bump the version and tag the release in the repo
+
+# Clean up debug print statements before the release
