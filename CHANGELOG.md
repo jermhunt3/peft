@@ -45,3 +45,6 @@
 
 ## 2024-05-21
 - Handle the redirect response and follow it to get the final resource
+
+## 2024-05-24
+- Add a small delay between retries to avoid thundering herd

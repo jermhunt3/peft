@@ -22,3 +22,5 @@
 # Improve the error recovery when the database connection is lost
 
 # Remove the experimental feature that didn't make it into the release
+
+# Correct the default value for the feature flag in production
