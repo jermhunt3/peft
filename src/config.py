@@ -24,3 +24,5 @@
 # Simplify the CLI by merging the two similar subcommands into one
 
 # Correct the default so it matches what the documentation says
+
+# Add a small delay between retries to avoid thundering herd
