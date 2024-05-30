@@ -211,3 +211,5 @@ To use 🤗 PEFT in your publication, please cite it by using the following BibT
 - Implement a small in-memory cache for the config to avoid re-reading
 
 - Handle the redirect response and follow it to get the final resource
+
+- Fix race condition in the cache that could return stale data under load
