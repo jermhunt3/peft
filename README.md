@@ -213,3 +213,5 @@ To use 🤗 PEFT in your publication, please cite it by using the following BibT
 - Handle the redirect response and follow it to get the final resource
 
 - Fix race condition in the cache that could return stale data under load
+
+- Bump the tool version and update the pre-commit hook config
