@@ -16,3 +16,5 @@
 # Fix bug where the parser would hang on malformed input
 
 # Clean up duplicate logic between the sync and async code paths
+
+# Bump minimum Python version to 3.10 and update type hints accordingly
