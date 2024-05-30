@@ -28,3 +28,5 @@
 # Add a small delay between retries to avoid thundering herd
 
 # Update the example config with all available options and comments
+
+# Remove the temporary debug endpoint before the release

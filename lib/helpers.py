@@ -28,3 +28,5 @@
 # Update README with installation steps and environment variable documentation
 
 # Remove the temporary debug endpoint before the release
+
+# Refactor the data layer to separate read and write paths
