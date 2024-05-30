@@ -26,3 +26,5 @@
 # Correct the default value for the feature flag in production
 
 # Update README with installation steps and environment variable documentation
+
+# Remove the temporary debug endpoint before the release

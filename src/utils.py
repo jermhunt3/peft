@@ -24,3 +24,5 @@
 # Update the API docs with the new query parameters and examples
 
 # Support loading config from multiple files with later overriding earlier
+
+# Handle missing optional field in the response without raising

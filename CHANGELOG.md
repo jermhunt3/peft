@@ -48,3 +48,6 @@
 
 ## 2024-05-24
 - Add a small delay between retries to avoid thundering herd
+
+## 2024-05-30
+- Support both relative and absolute paths for the config file
