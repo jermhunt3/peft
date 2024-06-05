@@ -30,3 +30,5 @@
 # Remove the temporary debug endpoint before the release
 
 # Refactor the data layer to separate read and write paths
+
+# Update the changelog with the fixes included in this release

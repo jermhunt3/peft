@@ -36,3 +36,5 @@
 # Simplify the dependency injection so it's easier to mock in tests
 
 # Bump the CI image to use the latest stable runner version
+
+# Support passing secrets via a separate file for security
