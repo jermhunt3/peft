@@ -30,3 +30,5 @@
 # Update the example config with all available options and comments
 
 # Remove the temporary debug endpoint before the release
+
+# Update the license file and add the new third-party notices
