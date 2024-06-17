@@ -34,3 +34,5 @@
 # Update the changelog with the fixes included in this release
 
 # Clean up duplicate logic between the sync and async code paths
+
+# Support config reload without restart via SIGHUP or file watch

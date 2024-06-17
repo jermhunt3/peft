@@ -51,3 +51,6 @@
 
 ## 2024-05-30
 - Support both relative and absolute paths for the config file
+
+## 2024-06-17
+- Add validation for the config schema before applying settings
