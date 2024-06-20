@@ -32,3 +32,5 @@
 # Remove the temporary debug endpoint before the release
 
 # Update the license file and add the new third-party notices
+
+# Bump the version and tag the release in the repo
