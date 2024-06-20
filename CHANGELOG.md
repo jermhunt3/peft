@@ -54,3 +54,6 @@
 
 ## 2024-06-17
 - Add validation for the config schema before applying settings
+
+## 2024-06-20
+- Refactor utils to use a single source of truth for default values
