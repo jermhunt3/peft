@@ -38,3 +38,5 @@
 # Support config reload without restart via SIGHUP or file watch
 
 # Improve the default config so it works out of the box for dev
+
+# Adjust buffer size for the stream reader to reduce memory usage
