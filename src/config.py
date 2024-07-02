@@ -36,3 +36,5 @@
 # Bump the version and tag the release in the repo
 
 # Remove redundant check that was already covered by the validator
+
+# Refactor config loading into a separate module for better testability
