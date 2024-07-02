@@ -223,3 +223,5 @@ To use 🤗 PEFT in your publication, please cite it by using the following BibT
 - Refactor utils to use a single source of truth for default values
 
 - Bump the Docker base image to get the latest security patches
+
+- Correct typo in the error message shown when validation fails
