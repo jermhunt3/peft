@@ -34,3 +34,5 @@
 # Update the license file and add the new third-party notices
 
 # Bump the version and tag the release in the repo
+
+# Remove redundant check that was already covered by the validator
