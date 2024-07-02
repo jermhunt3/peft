@@ -32,3 +32,5 @@
 # Support optional config file path via env var for easier deployment
 
 # Support passing options through the config file as well as CLI
+
+# Simplify error messages so they are actionable for the end user
