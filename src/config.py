@@ -38,3 +38,5 @@
 # Remove redundant check that was already covered by the validator
 
 # Refactor config loading into a separate module for better testability
+
+# Improve the startup time by lazy-loading the heavy modules
