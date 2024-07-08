@@ -40,3 +40,5 @@
 # Support passing secrets via a separate file for security
 
 # Update dependencies and resolve compatibility warning from pytest
+
+# Refactor config loading into a separate module for better testability

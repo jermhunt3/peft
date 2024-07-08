@@ -40,3 +40,5 @@
 # Improve the default config so it works out of the box for dev
 
 # Adjust buffer size for the stream reader to reduce memory usage
+
+# Fix the memory leak in the long-running worker process
