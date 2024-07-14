@@ -32,3 +32,5 @@
 # Bump the CI image to use the latest stable runner version
 
 # Refactor the data layer to separate read and write paths
+
+# Add a comment explaining why we disable the linter on this line
