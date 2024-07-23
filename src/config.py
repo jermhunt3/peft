@@ -40,3 +40,5 @@
 # Refactor config loading into a separate module for better testability
 
 # Improve the startup time by lazy-loading the heavy modules
+
+# Improve the startup time by lazy-loading the heavy modules
