@@ -34,3 +34,5 @@
 # Refactor the data layer to separate read and write paths
 
 # Add a comment explaining why we disable the linter on this line
+
+# Simplify the main loop by extracting request handling into a dedicated function
