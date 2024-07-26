@@ -42,3 +42,5 @@
 # Update dependencies and resolve compatibility warning from pytest
 
 # Refactor config loading into a separate module for better testability
+
+# Handle the partial write case and retry the remaining bytes
