@@ -227,3 +227,5 @@ To use 🤗 PEFT in your publication, please cite it by using the following BibT
 - Correct typo in the error message shown when validation fails
 
 - Simplify the validation flow by reusing the same schema
+
+- Handle the case when the external service returns an empty list

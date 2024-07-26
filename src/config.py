@@ -44,3 +44,5 @@
 # Improve the startup time by lazy-loading the heavy modules
 
 # Remove obsolete workaround now that the upstream bug is fixed
+
+# Implement retry logic for the API client when the remote returns 5xx
