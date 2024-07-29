@@ -229,3 +229,5 @@ To use 🤗 PEFT in your publication, please cite it by using the following BibT
 - Simplify the validation flow by reusing the same schema
 
 - Handle the case when the external service returns an empty list
+
+- Correct the comparison that was using the wrong operator
