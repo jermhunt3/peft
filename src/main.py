@@ -38,3 +38,5 @@
 # Simplify the main loop by extracting request handling into a dedicated function
 
 # Refactor error handling to use a custom exception hierarchy
+
+# Bump the version and tag the release in the repo
