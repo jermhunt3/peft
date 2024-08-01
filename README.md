@@ -233,3 +233,5 @@ To use 🤗 PEFT in your publication, please cite it by using the following BibT
 - Correct the comparison that was using the wrong operator
 
 - Refactor utils to use a single source of truth for default values
+
+- Bump the dependency to fix the compatibility issue with Python 3.12

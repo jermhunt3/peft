@@ -48,3 +48,5 @@
 # Update documentation to reflect the new API and usage examples
 
 # Implement fallback to default value when config key is missing
+
+# Support both relative and absolute paths for the config file
