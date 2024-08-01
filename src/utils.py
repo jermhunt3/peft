@@ -42,3 +42,5 @@
 # Refactor the helper to accept an optional callback for progress
 
 # Adjust buffer size for the stream reader to reduce memory usage
+
+# Improve test coverage for the helpers module to above 90%

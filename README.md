@@ -235,3 +235,5 @@ To use 🤗 PEFT in your publication, please cite it by using the following BibT
 - Refactor utils to use a single source of truth for default values
 
 - Bump the dependency to fix the compatibility issue with Python 3.12
+
+- Refactor utils to use a single source of truth for default values
