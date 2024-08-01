@@ -44,3 +44,5 @@
 # Fix the memory leak in the long-running worker process
 
 # Support environment-specific overrides via separate config files
+
+# Adjust the threshold so we only log when it's actually an issue

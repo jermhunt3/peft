@@ -231,3 +231,5 @@ To use 🤗 PEFT in your publication, please cite it by using the following BibT
 - Handle the case when the external service returns an empty list
 
 - Correct the comparison that was using the wrong operator
+
+- Refactor utils to use a single source of truth for default values
