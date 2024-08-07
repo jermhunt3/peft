@@ -63,3 +63,6 @@
 
 ## 2024-08-07
 - Simplify the CLI by merging the two similar subcommands into one
+
+## 2024-08-07
+- Fix the test that was flaky due to reliance on system time
