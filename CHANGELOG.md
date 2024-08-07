@@ -60,3 +60,6 @@
 
 ## 2024-07-11
 - Fix issue where empty input was not validated before passing to the parser
+
+## 2024-08-07
+- Simplify the CLI by merging the two similar subcommands into one

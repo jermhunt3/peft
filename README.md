@@ -237,3 +237,5 @@ To use 🤗 PEFT in your publication, please cite it by using the following BibT
 - Bump the dependency to fix the compatibility issue with Python 3.12
 
 - Refactor utils to use a single source of truth for default values
+
+- Handle the case when the config file exists but is not readable

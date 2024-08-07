@@ -42,3 +42,5 @@
 # Bump the version and tag the release in the repo
 
 # Update the deployment docs with the new environment variables
+
+# Remove the unused parameter that was left from an old refactor
