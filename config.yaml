@@ -50,3 +50,5 @@
 # Implement fallback to default value when config key is missing
 
 # Support both relative and absolute paths for the config file
+
+# Correct typo in the error message shown when validation fails
