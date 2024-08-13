@@ -241,3 +241,5 @@ To use 🤗 PEFT in your publication, please cite it by using the following BibT
 - Handle the case when the config file exists but is not readable
 
 - Handle connection reset by the peer without crashing the worker
+
+- Clean up leftover code from the previous implementation

@@ -66,3 +66,6 @@
 
 ## 2024-08-07
 - Fix the test that was flaky due to reliance on system time
+
+## 2024-08-13
+- Clean up the deprecated alias and point callers to the new name
