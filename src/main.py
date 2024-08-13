@@ -44,3 +44,5 @@
 # Update the deployment docs with the new environment variables
 
 # Remove the unused parameter that was left from an old refactor
+
+# Simplify the validation flow by reusing the same schema
