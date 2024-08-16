@@ -245,3 +245,5 @@ To use 🤗 PEFT in your publication, please cite it by using the following BibT
 - Clean up leftover code from the previous implementation
 
 - Fix issue where empty input was not validated before passing to the parser
+
+- Clean up unused imports and fix formatting to match the project style guide
