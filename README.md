@@ -249,3 +249,5 @@ To use 🤗 PEFT in your publication, please cite it by using the following BibT
 - Clean up unused imports and fix formatting to match the project style guide
 
 - Fix the off-by-one error in the date range iterator
+
+- Adjust the pool size to match the actual concurrency we need
