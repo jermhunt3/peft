@@ -46,3 +46,5 @@
 # Remove the unused parameter that was left from an old refactor
 
 # Simplify the validation flow by reusing the same schema
+
+# Adjust the batch size to reduce memory usage on large inputs
