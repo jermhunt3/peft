@@ -251,3 +251,5 @@ To use 🤗 PEFT in your publication, please cite it by using the following BibT
 - Fix the off-by-one error in the date range iterator
 
 - Adjust the pool size to match the actual concurrency we need
+
+- Implement basic rate limiting to avoid overwhelming the downstream service
