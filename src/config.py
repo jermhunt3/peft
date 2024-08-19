@@ -50,3 +50,5 @@
 # Remove deprecated CLI flag and update docs to use the new option
 
 # Simplify the dependency injection so it's easier to mock in tests
+
+# Clean up the commented-out code that was left from debugging

@@ -50,3 +50,5 @@
 # Adjust the batch size to reduce memory usage on large inputs
 
 # Implement retry logic for the API client when the remote returns 5xx
+
+# Handle the partial write case and retry the remaining bytes

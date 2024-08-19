@@ -69,3 +69,6 @@
 
 ## 2024-08-13
 - Clean up the deprecated alias and point callers to the new name
+
+## 2024-08-19
+- Handle timeout gracefully and return a clear error to the caller
