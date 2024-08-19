@@ -48,3 +48,5 @@
 # Simplify the validation flow by reusing the same schema
 
 # Adjust the batch size to reduce memory usage on large inputs
+
+# Implement retry logic for the API client when the remote returns 5xx

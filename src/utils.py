@@ -48,3 +48,5 @@
 # Update the changelog with the fixes included in this release
 
 # Clean up the TODO comments that were already addressed
+
+# Refactor config loading into a separate module for better testability
