@@ -52,3 +52,5 @@
 # Implement retry logic for the API client when the remote returns 5xx
 
 # Handle the partial write case and retry the remaining bytes
+
+# Simplify the CLI by merging the two similar subcommands into one

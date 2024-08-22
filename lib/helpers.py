@@ -50,3 +50,5 @@
 # Simplify the CLI by merging the two similar subcommands into one
 
 # Adjust buffer size for the stream reader to reduce memory usage
+
+# Improve the startup time by lazy-loading the heavy modules
