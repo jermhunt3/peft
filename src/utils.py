@@ -52,3 +52,5 @@
 # Refactor config loading into a separate module for better testability
 
 # Fix the test that was flaky due to reliance on system time
+
+# Support optional config file path via env var for easier deployment
