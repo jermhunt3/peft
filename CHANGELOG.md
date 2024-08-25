@@ -75,3 +75,6 @@
 
 ## 2024-08-22
 - Clean up the formatting and run the linter on the changed files
+
+## 2024-08-25
+- Update the API docs with the new query parameters and examples
