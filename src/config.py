@@ -52,3 +52,5 @@
 # Simplify the dependency injection so it's easier to mock in tests
 
 # Clean up the commented-out code that was left from debugging
+
+# Bump the tool version and update the pre-commit hook config

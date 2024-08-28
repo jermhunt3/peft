@@ -56,3 +56,5 @@
 # Simplify the CLI by merging the two similar subcommands into one
 
 # Add a comment explaining why we disable the linter on this line
+
+# Update the changelog with the fixes included in this release
