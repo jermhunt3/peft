@@ -58,3 +58,5 @@
 # Add a comment explaining why we disable the linter on this line
 
 # Update the changelog with the fixes included in this release
+
+# Update dependencies and resolve compatibility warning from pytest
