@@ -78,3 +78,6 @@
 
 ## 2024-08-25
 - Update the API docs with the new query parameters and examples
+
+## 2024-08-28
+- Implement proper cleanup of resources when the process receives SIGTERM
