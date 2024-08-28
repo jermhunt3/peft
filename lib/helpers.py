@@ -52,3 +52,5 @@
 # Adjust buffer size for the stream reader to reduce memory usage
 
 # Improve the startup time by lazy-loading the heavy modules
+
+# Bump version to 1.2.0 and add changelog entry for the new features
