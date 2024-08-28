@@ -255,3 +255,5 @@ To use 🤗 PEFT in your publication, please cite it by using the following BibT
 - Implement basic rate limiting to avoid overwhelming the downstream service
 
 - Implement proper backoff with jitter for the retry logic
+
+- Handle the partial write case and retry the remaining bytes
