@@ -81,3 +81,6 @@
 
 ## 2024-08-28
 - Implement proper cleanup of resources when the process receives SIGTERM
+
+## 2024-08-28
+- Update the license file and add the new third-party notices

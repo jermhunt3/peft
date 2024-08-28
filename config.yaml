@@ -64,3 +64,5 @@
 # Support environment-specific overrides via separate config files
 
 # Clean up unused imports and fix formatting to match the project style guide
+
+# Refactor error handling to use a custom exception hierarchy
