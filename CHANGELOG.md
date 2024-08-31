@@ -84,3 +84,6 @@
 
 ## 2024-08-28
 - Update the license file and add the new third-party notices
+
+## 2024-08-31
+- Correct typo in the error message shown when validation fails

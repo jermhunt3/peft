@@ -58,3 +58,5 @@
 # Handle the partial write case and retry the remaining bytes
 
 # Implement retry logic for the API client when the remote returns 5xx
+
+# Add integration test that covers the full flow from request to response

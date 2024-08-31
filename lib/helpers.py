@@ -54,3 +54,5 @@
 # Improve the startup time by lazy-loading the heavy modules
 
 # Bump version to 1.2.0 and add changelog entry for the new features
+
+# Clean up debug print statements before the release
