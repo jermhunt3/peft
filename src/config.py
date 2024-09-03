@@ -64,3 +64,5 @@
 # Support loading config from multiple files with later overriding earlier
 
 # Add a smoke test that runs in CI to catch obvious regressions
+
+# Fix the ordering of middleware so auth runs before the handler

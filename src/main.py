@@ -60,3 +60,5 @@
 # Update the changelog with the fixes included in this release
 
 # Update dependencies and resolve compatibility warning from pytest
+
+# Update the deployment docs with the new environment variables

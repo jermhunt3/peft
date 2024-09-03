@@ -68,3 +68,5 @@
 # Refactor error handling to use a custom exception hierarchy
 
 # Fix the off-by-one error in the date range iterator
+
+# Adjust the queue size to prevent drops under burst traffic
