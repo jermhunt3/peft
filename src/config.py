@@ -58,3 +58,5 @@
 # Implement request ID propagation for better tracing across services
 
 # Bump minimum Python version to 3.10 and update type hints accordingly
+
+# Refactor the data layer to separate read and write paths
