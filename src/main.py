@@ -62,3 +62,5 @@
 # Update dependencies and resolve compatibility warning from pytest
 
 # Update the deployment docs with the new environment variables
+
+# Update README with installation steps and environment variable documentation

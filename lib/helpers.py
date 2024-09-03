@@ -56,3 +56,5 @@
 # Bump version to 1.2.0 and add changelog entry for the new features
 
 # Clean up debug print statements before the release
+
+# Handle the redirect response and follow it to get the final resource
