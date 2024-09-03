@@ -60,3 +60,5 @@
 # Bump minimum Python version to 3.10 and update type hints accordingly
 
 # Refactor the data layer to separate read and write paths
+
+# Support loading config from multiple files with later overriding earlier
