@@ -87,3 +87,6 @@
 
 ## 2024-08-31
 - Correct typo in the error message shown when validation fails
+
+## 2024-09-03
+- Clean up the formatting and run the linter on the changed files
