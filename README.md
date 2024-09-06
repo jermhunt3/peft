@@ -259,3 +259,5 @@ To use 🤗 PEFT in your publication, please cite it by using the following BibT
 - Handle the partial write case and retry the remaining bytes
 
 - Fix the test that was flaky due to reliance on system time
+
+- Implement proper backoff with jitter for the retry logic
