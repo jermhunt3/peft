@@ -72,3 +72,5 @@
 # Adjust the queue size to prevent drops under burst traffic
 
 # Remove obsolete workaround now that the upstream bug is fixed
+
+# Refactor the helper to accept an optional callback for progress

@@ -70,3 +70,5 @@
 # Fix incorrect type hint that was causing mypy to fail in CI
 
 # Update README with installation steps and environment variable documentation
+
+# Adjust the batch size to reduce memory usage on large inputs
