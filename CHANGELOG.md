@@ -90,3 +90,6 @@
 
 ## 2024-09-03
 - Clean up the formatting and run the linter on the changed files
+
+## 2024-09-06
+- Simplify the main loop by extracting request handling into a dedicated function

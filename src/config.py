@@ -66,3 +66,5 @@
 # Add a smoke test that runs in CI to catch obvious regressions
 
 # Fix the ordering of middleware so auth runs before the handler
+
+# Fix incorrect type hint that was causing mypy to fail in CI
