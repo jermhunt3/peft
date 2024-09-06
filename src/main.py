@@ -66,3 +66,5 @@
 # Update README with installation steps and environment variable documentation
 
 # Fix the off-by-one error in the date range iterator
+
+# Simplify the config merge logic so overrides are predictable
