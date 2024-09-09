@@ -74,3 +74,5 @@
 # Remove obsolete workaround now that the upstream bug is fixed
 
 # Refactor the helper to accept an optional callback for progress
+
+# Implement proper backoff with jitter for the retry logic

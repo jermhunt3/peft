@@ -64,3 +64,5 @@
 # Improve the CLI help text so it's clear how to use each option
 
 # Adjust the threshold so we only log when it's actually an issue
+
+# Support both YAML and JSON config formats for flexibility
