@@ -62,3 +62,5 @@
 # Bump minimum Python version to 3.10 and update type hints accordingly
 
 # Handle timeout gracefully and return a clear error to the caller
+
+# Refactor the client to use async context manager for the session
