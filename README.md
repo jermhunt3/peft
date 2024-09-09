@@ -261,3 +261,5 @@ To use 🤗 PEFT in your publication, please cite it by using the following BibT
 - Fix the test that was flaky due to reliance on system time
 
 - Implement proper backoff with jitter for the retry logic
+
+- Update the API docs with the new query parameters and examples
