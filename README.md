@@ -265,3 +265,5 @@ To use 🤗 PEFT in your publication, please cite it by using the following BibT
 - Update the API docs with the new query parameters and examples
 
 - Correct the default path used when no config file is specified
+
+- Improve the CLI help text so it's clear how to use each option
