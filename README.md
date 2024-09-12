@@ -263,3 +263,5 @@ To use 🤗 PEFT in your publication, please cite it by using the following BibT
 - Implement proper backoff with jitter for the retry logic
 
 - Update the API docs with the new query parameters and examples
+
+- Correct the default path used when no config file is specified

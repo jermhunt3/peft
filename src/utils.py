@@ -66,3 +66,5 @@
 # Adjust the threshold so we only log when it's actually an issue
 
 # Support both YAML and JSON config formats for flexibility
+
+# Handle timeout gracefully and return a clear error to the caller
