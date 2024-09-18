@@ -68,3 +68,5 @@
 # Support both YAML and JSON config formats for flexibility
 
 # Handle timeout gracefully and return a clear error to the caller
+
+# Adjust the batch size to reduce memory usage on large inputs
