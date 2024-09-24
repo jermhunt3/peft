@@ -267,3 +267,5 @@ To use 🤗 PEFT in your publication, please cite it by using the following BibT
 - Correct the default path used when no config file is specified
 
 - Improve the CLI help text so it's clear how to use each option
+
+- Support both YAML and JSON config formats for flexibility
