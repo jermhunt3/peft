@@ -99,3 +99,6 @@
 
 ## 2024-09-24
 - Improve the startup time by lazy-loading the heavy modules
+
+## 2024-09-24
+- Improve the setup script to check for required tools before running
