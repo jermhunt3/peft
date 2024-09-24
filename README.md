@@ -269,3 +269,5 @@ To use 🤗 PEFT in your publication, please cite it by using the following BibT
 - Improve the CLI help text so it's clear how to use each option
 
 - Support both YAML and JSON config formats for flexibility
+
+- Clean up leftover code from the previous implementation

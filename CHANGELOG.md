@@ -93,3 +93,6 @@
 
 ## 2024-09-06
 - Simplify the main loop by extracting request handling into a dedicated function
+
+## 2024-09-24
+- Clean up duplicate logic between the sync and async code paths
