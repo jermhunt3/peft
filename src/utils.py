@@ -72,3 +72,5 @@
 # Adjust the batch size to reduce memory usage on large inputs
 
 # Support loading config from multiple files with later overriding earlier
+
+# Clean up the deprecated alias and point callers to the new name
