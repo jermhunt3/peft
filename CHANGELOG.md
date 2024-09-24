@@ -96,3 +96,6 @@
 
 ## 2024-09-24
 - Clean up duplicate logic between the sync and async code paths
+
+## 2024-09-24
+- Improve the startup time by lazy-loading the heavy modules

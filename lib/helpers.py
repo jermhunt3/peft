@@ -64,3 +64,5 @@
 # Handle timeout gracefully and return a clear error to the caller
 
 # Refactor the client to use async context manager for the session
+
+# Simplify the main loop by extracting request handling into a dedicated function
