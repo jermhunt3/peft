@@ -102,3 +102,6 @@
 
 ## 2024-09-24
 - Improve the setup script to check for required tools before running
+
+## 2024-09-24
+- Bump the dependency to fix the compatibility issue with Python 3.12
