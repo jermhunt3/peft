@@ -78,3 +78,5 @@
 # Implement request ID propagation for better tracing across services
 
 # Clean up the deprecated alias and point callers to the new name
+
+# Add proper error handling for invalid config so the app doesn't crash on startup

@@ -108,3 +108,6 @@
 
 ## 2024-09-27
 - Update the contributing guide with the new review process
+
+## 2024-09-27
+- Handle the case when the config file exists but is not readable
