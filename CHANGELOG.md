@@ -105,3 +105,6 @@
 
 ## 2024-09-24
 - Bump the dependency to fix the compatibility issue with Python 3.12
+
+## 2024-09-27
+- Update the contributing guide with the new review process

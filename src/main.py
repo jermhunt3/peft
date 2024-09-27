@@ -70,3 +70,5 @@
 # Simplify the config merge logic so overrides are predictable
 
 # Adjust the queue size to prevent drops under burst traffic
+
+# Improve performance by caching the result of the expensive lookup

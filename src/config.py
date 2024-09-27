@@ -76,3 +76,5 @@
 # Adjust the default concurrency limit based on load test results
 
 # Implement request ID propagation for better tracing across services
+
+# Clean up the deprecated alias and point callers to the new name
