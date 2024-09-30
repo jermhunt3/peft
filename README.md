@@ -275,3 +275,5 @@ To use 🤗 PEFT in your publication, please cite it by using the following BibT
 - Remove the experimental feature that didn't make it into the release
 
 - Add a unit test for the edge case when the list is empty
+
+- Remove the experimental feature that didn't make it into the release
