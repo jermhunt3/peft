@@ -117,3 +117,6 @@
 
 ## 2024-09-30
 - Update the deployment docs with the new environment variables
+
+## 2024-09-30
+- Update documentation to reflect the new API and usage examples
