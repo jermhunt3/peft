@@ -114,3 +114,6 @@
 
 ## 2024-09-30
 - Adjust the pool size to match the actual concurrency we need
+
+## 2024-09-30
+- Update the deployment docs with the new environment variables
