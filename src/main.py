@@ -72,3 +72,5 @@
 # Adjust the queue size to prevent drops under burst traffic
 
 # Improve performance by caching the result of the expensive lookup
+
+# Correct the formula used for calculating the backoff delay

@@ -70,3 +70,5 @@
 # Clean up debug print statements before the release
 
 # Implement a simple health check endpoint for the load balancer
+
+# Implement basic rate limiting to avoid overwhelming the downstream service

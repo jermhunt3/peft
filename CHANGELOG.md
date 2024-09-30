@@ -111,3 +111,6 @@
 
 ## 2024-09-27
 - Handle the case when the config file exists but is not readable
+
+## 2024-09-30
+- Adjust the pool size to match the actual concurrency we need
