@@ -74,3 +74,5 @@
 # Support loading config from multiple files with later overriding earlier
 
 # Clean up the deprecated alias and point callers to the new name
+
+# Update the example config with all available options and comments
