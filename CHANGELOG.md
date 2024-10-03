@@ -120,3 +120,6 @@
 
 ## 2024-09-30
 - Update documentation to reflect the new API and usage examples
+
+## 2024-10-03
+- Refactor the data layer to separate read and write paths
