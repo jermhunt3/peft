@@ -281,3 +281,5 @@ To use 🤗 PEFT in your publication, please cite it by using the following BibT
 - Support passing options through the config file as well as CLI
 
 - Simplify error messages so they are actionable for the end user
+
+- Improve the setup script to check for required tools before running
