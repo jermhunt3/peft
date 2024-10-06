@@ -78,3 +78,5 @@
 # Fix issue where empty input was not validated before passing to the parser
 
 # Refactor config loading into a separate module for better testability
+
+# Support config reload without restart via SIGHUP or file watch
