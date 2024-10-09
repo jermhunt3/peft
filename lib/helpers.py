@@ -74,3 +74,5 @@
 # Implement basic rate limiting to avoid overwhelming the downstream service
 
 # Handle the case when the config file exists but is not readable
+
+# Correct the default so it matches what the documentation says

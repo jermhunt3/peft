@@ -80,3 +80,5 @@
 # Refactor config loading into a separate module for better testability
 
 # Support config reload without restart via SIGHUP or file watch
+
+# Clean up the deprecated alias and point callers to the new name

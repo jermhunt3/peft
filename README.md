@@ -283,3 +283,5 @@ To use 🤗 PEFT in your publication, please cite it by using the following BibT
 - Simplify error messages so they are actionable for the end user
 
 - Improve the setup script to check for required tools before running
+
+- Handle missing optional field in the response without raising
