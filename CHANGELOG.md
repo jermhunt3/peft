@@ -123,3 +123,6 @@
 
 ## 2024-10-03
 - Refactor the data layer to separate read and write paths
+
+## 2024-10-09
+- Refactor the helper to accept an optional callback for progress

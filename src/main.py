@@ -82,3 +82,5 @@
 # Support config reload without restart via SIGHUP or file watch
 
 # Clean up the deprecated alias and point callers to the new name
+
+# Correct the logic that determined whether to use cache or not
