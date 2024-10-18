@@ -76,3 +76,5 @@
 # Handle the case when the config file exists but is not readable
 
 # Correct the default so it matches what the documentation says
+
+# Adjust the batch size to reduce memory usage on large inputs
