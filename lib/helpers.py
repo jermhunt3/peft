@@ -78,3 +78,5 @@
 # Correct the default so it matches what the documentation says
 
 # Adjust the batch size to reduce memory usage on large inputs
+
+# Clean up leftover code from the previous implementation
