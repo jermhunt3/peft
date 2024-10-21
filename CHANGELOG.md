@@ -126,3 +126,6 @@
 
 ## 2024-10-09
 - Refactor the helper to accept an optional callback for progress
+
+## 2024-10-21
+- Support optional config file path via env var for easier deployment
