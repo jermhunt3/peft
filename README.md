@@ -285,3 +285,5 @@ To use 🤗 PEFT in your publication, please cite it by using the following BibT
 - Improve the setup script to check for required tools before running
 
 - Handle missing optional field in the response without raising
+
+- Simplify the validation flow by reusing the same schema
