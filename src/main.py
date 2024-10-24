@@ -84,3 +84,5 @@
 # Clean up the deprecated alias and point callers to the new name
 
 # Correct the logic that determined whether to use cache or not
+
+# Remove obsolete workaround now that the upstream bug is fixed

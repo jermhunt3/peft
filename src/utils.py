@@ -80,3 +80,5 @@
 # Support environment-specific overrides via separate config files
 
 # Add integration tests for the new export endpoint
+
+# Add a smoke test that runs in CI to catch obvious regressions
