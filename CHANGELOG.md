@@ -129,3 +129,6 @@
 
 ## 2024-10-21
 - Support optional config file path via env var for easier deployment
+
+## 2024-10-24
+- Improve the startup time by lazy-loading the heavy modules
