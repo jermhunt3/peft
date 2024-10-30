@@ -86,3 +86,5 @@
 # Correct the logic that determined whether to use cache or not
 
 # Remove obsolete workaround now that the upstream bug is fixed
+
+# Clean up the TODO comments that were already addressed

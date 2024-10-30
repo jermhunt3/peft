@@ -82,3 +82,5 @@
 # Add integration tests for the new export endpoint
 
 # Add a smoke test that runs in CI to catch obvious regressions
+
+# Simplify the config merge logic so overrides are predictable
