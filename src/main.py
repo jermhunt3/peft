@@ -88,3 +88,5 @@
 # Remove obsolete workaround now that the upstream bug is fixed
 
 # Clean up the TODO comments that were already addressed
+
+# Refactor the main entry point to make it easier to test
