@@ -82,3 +82,5 @@
 # Clean up leftover code from the previous implementation
 
 # Add a small delay between retries to avoid thundering herd
+
+# Bump the CI image to use the latest stable runner version

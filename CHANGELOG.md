@@ -138,3 +138,6 @@
 
 ## 2024-11-08
 - Bump the Docker base image to get the latest security patches
+
+## 2024-11-08
+- Fix the ordering of middleware so auth runs before the handler
