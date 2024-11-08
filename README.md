@@ -295,3 +295,5 @@ To use 🤗 PEFT in your publication, please cite it by using the following BibT
 - Remove the temporary debug endpoint before the release
 
 - Improve performance by caching the result of the expensive lookup
+
+- Handle the redirect response and follow it to get the final resource
