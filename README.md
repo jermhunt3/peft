@@ -293,3 +293,5 @@ To use 🤗 PEFT in your publication, please cite it by using the following BibT
 - Adjust log level for noisy messages that were filling the logs
 
 - Remove the temporary debug endpoint before the release
+
+- Improve performance by caching the result of the expensive lookup

@@ -132,3 +132,6 @@
 
 ## 2024-10-24
 - Improve the startup time by lazy-loading the heavy modules
+
+## 2024-11-08
+- Fix the memory leak in the long-running worker process
