@@ -297,3 +297,5 @@ To use 🤗 PEFT in your publication, please cite it by using the following BibT
 - Improve performance by caching the result of the expensive lookup
 
 - Handle the redirect response and follow it to get the final resource
+
+- Support custom headers in the client for API key or auth tokens

@@ -88,3 +88,5 @@
 # Support passing secrets via a separate file for security
 
 # Remove the deprecated wrapper and use the library API directly
+
+# Implement retry logic for the API client when the remote returns 5xx

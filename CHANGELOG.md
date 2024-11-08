@@ -141,3 +141,6 @@
 
 ## 2024-11-08
 - Fix the ordering of middleware so auth runs before the handler
+
+## 2024-11-08
+- Correct typo in the error message shown when validation fails
