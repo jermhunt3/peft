@@ -299,3 +299,5 @@ To use 🤗 PEFT in your publication, please cite it by using the following BibT
 - Handle the redirect response and follow it to get the final resource
 
 - Support custom headers in the client for API key or auth tokens
+
+- Add a unit test for the edge case when the list is empty

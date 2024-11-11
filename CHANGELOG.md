@@ -144,3 +144,6 @@
 
 ## 2024-11-08
 - Correct typo in the error message shown when validation fails
+
+## 2024-11-11
+- Bump the CI image to use the latest stable runner version

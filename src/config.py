@@ -90,3 +90,5 @@
 # Remove the deprecated wrapper and use the library API directly
 
 # Implement retry logic for the API client when the remote returns 5xx
+
+# Fix incorrect type hint that was causing mypy to fail in CI
