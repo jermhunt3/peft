@@ -301,3 +301,5 @@ To use 🤗 PEFT in your publication, please cite it by using the following BibT
 - Support custom headers in the client for API key or auth tokens
 
 - Add a unit test for the edge case when the list is empty
+
+- Simplify the validation flow by reusing the same schema

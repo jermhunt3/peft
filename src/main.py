@@ -94,3 +94,5 @@
 # Remove the experimental feature that didn't make it into the release
 
 # Remove deprecated CLI flag and update docs to use the new option
+
+# Update dependencies and resolve compatibility warning from pytest
