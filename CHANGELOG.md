@@ -147,3 +147,6 @@
 
 ## 2024-11-11
 - Bump the CI image to use the latest stable runner version
+
+## 2024-11-20
+- Clean up debug print statements before the release

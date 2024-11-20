@@ -92,3 +92,5 @@
 # Implement retry logic for the API client when the remote returns 5xx
 
 # Fix incorrect type hint that was causing mypy to fail in CI
+
+# Simplify the CLI by merging the two similar subcommands into one
