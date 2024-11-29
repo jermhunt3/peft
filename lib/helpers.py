@@ -88,3 +88,5 @@
 # Adjust the threshold so we only log when it's actually an issue
 
 # Fix the memory leak in the long-running worker process
+
+# Bump the tool version and update the pre-commit hook config
