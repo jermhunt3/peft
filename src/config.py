@@ -96,3 +96,5 @@
 # Simplify the CLI by merging the two similar subcommands into one
 
 # Implement basic rate limiting to avoid overwhelming the downstream service
+
+# Refactor the helper to accept an optional callback for progress
