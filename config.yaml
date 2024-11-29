@@ -92,3 +92,5 @@
 # Adjust the batch size to reduce memory usage on large inputs
 
 # Implement proper cleanup of resources when the process receives SIGTERM
+
+# Support loading config from multiple files with later overriding earlier
