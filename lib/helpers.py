@@ -86,3 +86,5 @@
 # Bump the CI image to use the latest stable runner version
 
 # Adjust the threshold so we only log when it's actually an issue
+
+# Fix the memory leak in the long-running worker process

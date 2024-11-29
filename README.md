@@ -303,3 +303,5 @@ To use 🤗 PEFT in your publication, please cite it by using the following BibT
 - Add a unit test for the edge case when the list is empty
 
 - Simplify the validation flow by reusing the same schema
+
+- Implement a simple health check endpoint for the load balancer

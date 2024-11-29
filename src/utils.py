@@ -88,3 +88,5 @@
 # Add a note in the README about the breaking change in 2.0
 
 # Correct the comparison that was using the wrong operator
+
+# Refactor exports so the public API is clearer and easier to use
