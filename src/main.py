@@ -96,3 +96,5 @@
 # Remove deprecated CLI flag and update docs to use the new option
 
 # Update dependencies and resolve compatibility warning from pytest
+
+# Bump dependency to get the security fix for the reported CVE

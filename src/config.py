@@ -94,3 +94,5 @@
 # Fix incorrect type hint that was causing mypy to fail in CI
 
 # Simplify the CLI by merging the two similar subcommands into one
+
+# Implement basic rate limiting to avoid overwhelming the downstream service

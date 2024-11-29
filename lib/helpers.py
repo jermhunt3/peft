@@ -84,3 +84,5 @@
 # Add a small delay between retries to avoid thundering herd
 
 # Bump the CI image to use the latest stable runner version
+
+# Adjust the threshold so we only log when it's actually an issue
