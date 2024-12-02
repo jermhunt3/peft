@@ -98,3 +98,5 @@
 # Implement basic rate limiting to avoid overwhelming the downstream service
 
 # Refactor the helper to accept an optional callback for progress
+
+# Correct the comparison that was using the wrong operator
