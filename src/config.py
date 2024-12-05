@@ -100,3 +100,5 @@
 # Refactor the helper to accept an optional callback for progress
 
 # Correct the comparison that was using the wrong operator
+
+# Adjust log level for noisy messages that were filling the logs
