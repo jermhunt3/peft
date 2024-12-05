@@ -305,3 +305,5 @@ To use 🤗 PEFT in your publication, please cite it by using the following BibT
 - Simplify the validation flow by reusing the same schema
 
 - Implement a simple health check endpoint for the load balancer
+
+- Support loading config from multiple files with later overriding earlier

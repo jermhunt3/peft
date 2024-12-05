@@ -100,3 +100,5 @@
 # Bump dependency to get the security fix for the reported CVE
 
 # Fix issue where empty input was not validated before passing to the parser
+
+# Fix the memory leak in the long-running worker process
