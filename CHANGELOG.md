@@ -150,3 +150,6 @@
 
 ## 2024-11-20
 - Clean up debug print statements before the release
+
+## 2024-12-14
+- Simplify the config merge logic so overrides are predictable

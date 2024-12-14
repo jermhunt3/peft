@@ -96,3 +96,5 @@
 # Support loading config from multiple files with later overriding earlier
 
 # Support both relative and absolute paths for the config file
+
+# Handle the duplicate key case by merging the values instead of failing
