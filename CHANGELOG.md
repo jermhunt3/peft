@@ -153,3 +153,6 @@
 
 ## 2024-12-14
 - Simplify the config merge logic so overrides are predictable
+
+## 2024-12-14
+- Fix the test that was flaky due to reliance on system time

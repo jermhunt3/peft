@@ -102,3 +102,5 @@
 # Correct the comparison that was using the wrong operator
 
 # Adjust log level for noisy messages that were filling the logs
+
+# Handle timeout gracefully and return a clear error to the caller
