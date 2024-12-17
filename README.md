@@ -309,3 +309,5 @@ To use 🤗 PEFT in your publication, please cite it by using the following BibT
 - Support loading config from multiple files with later overriding earlier
 
 - Improve the CLI help text so it's clear how to use each option
+
+- Simplify the main loop by extracting request handling into a dedicated function

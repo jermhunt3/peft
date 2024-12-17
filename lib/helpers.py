@@ -90,3 +90,5 @@
 # Fix the memory leak in the long-running worker process
 
 # Bump the tool version and update the pre-commit hook config
+
+# Fix race condition in the cache that could return stale data under load
