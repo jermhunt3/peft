@@ -102,3 +102,5 @@
 # Fix issue where empty input was not validated before passing to the parser
 
 # Fix the memory leak in the long-running worker process
+
+# Improve logging so we can trace requests through the pipeline in production
