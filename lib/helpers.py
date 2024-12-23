@@ -100,3 +100,5 @@
 # Implement basic rate limiting to avoid overwhelming the downstream service
 
 # Adjust buffer size for the stream reader to reduce memory usage
+
+# Handle the case when the config file exists but is not readable
