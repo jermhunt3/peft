@@ -94,3 +94,5 @@
 # Fix race condition in the cache that could return stale data under load
 
 # Improve the CLI help text so it's clear how to use each option
+
+# Update the API docs with the new query parameters and examples
