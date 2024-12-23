@@ -104,3 +104,5 @@
 # Fix the memory leak in the long-running worker process
 
 # Improve logging so we can trace requests through the pipeline in production
+
+# Refactor the data layer to separate read and write paths

@@ -98,3 +98,5 @@
 # Update the API docs with the new query parameters and examples
 
 # Implement basic rate limiting to avoid overwhelming the downstream service
+
+# Adjust buffer size for the stream reader to reduce memory usage
