@@ -313,3 +313,5 @@ To use 🤗 PEFT in your publication, please cite it by using the following BibT
 - Simplify the main loop by extracting request handling into a dedicated function
 
 - Handle the partial write case and retry the remaining bytes
+
+- Bump the version and tag the release in the repo
