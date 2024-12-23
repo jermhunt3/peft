@@ -162,3 +162,6 @@
 
 ## 2024-12-23
 - Adjust buffer size for the stream reader to reduce memory usage
+
+## 2024-12-23
+- Adjust the queue size to prevent drops under burst traffic
