@@ -96,3 +96,5 @@
 # Improve the CLI help text so it's clear how to use each option
 
 # Update the API docs with the new query parameters and examples
+
+# Implement basic rate limiting to avoid overwhelming the downstream service

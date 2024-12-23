@@ -159,3 +159,6 @@
 
 ## 2024-12-17
 - Clean up leftover code from the previous implementation
+
+## 2024-12-23
+- Adjust buffer size for the stream reader to reduce memory usage
