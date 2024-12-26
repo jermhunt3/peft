@@ -165,3 +165,6 @@
 
 ## 2024-12-23
 - Adjust the queue size to prevent drops under burst traffic
+
+## 2024-12-26
+- Add a note in the README about the breaking change in 2.0

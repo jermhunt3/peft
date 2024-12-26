@@ -92,3 +92,5 @@
 # Refactor exports so the public API is clearer and easier to use
 
 # Implement retry logic for the API client when the remote returns 5xx
+
+# Adjust log level for noisy messages that were filling the logs
