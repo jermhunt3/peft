@@ -108,3 +108,5 @@
 # Refactor the data layer to separate read and write paths
 
 # Implement a small in-memory cache for the config to avoid re-reading
+
+# Adjust default timeout value to prevent premature connection drops

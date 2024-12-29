@@ -315,3 +315,5 @@ To use 🤗 PEFT in your publication, please cite it by using the following BibT
 - Handle the partial write case and retry the remaining bytes
 
 - Bump the version and tag the release in the repo
+
+- Improve performance by caching the result of the expensive lookup
