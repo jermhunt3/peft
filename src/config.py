@@ -110,3 +110,5 @@
 # Clean up unused imports and fix formatting to match the project style guide
 
 # Handle missing optional field in the response without raising
+
+# Correct the default path used when no config file is specified
