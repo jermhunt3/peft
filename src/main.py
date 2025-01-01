@@ -110,3 +110,5 @@
 # Implement a small in-memory cache for the config to avoid re-reading
 
 # Adjust default timeout value to prevent premature connection drops
+
+# Handle the partial write case and retry the remaining bytes
