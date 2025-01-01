@@ -108,3 +108,5 @@
 # Adjust log level for noisy messages that were filling the logs
 
 # Clean up unused imports and fix formatting to match the project style guide
+
+# Handle missing optional field in the response without raising
