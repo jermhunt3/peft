@@ -104,3 +104,5 @@
 # Handle the case when the config file exists but is not readable
 
 # Fix the off-by-one error in the date range iterator
+
+# Remove the experimental feature that didn't make it into the release
