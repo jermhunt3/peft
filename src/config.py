@@ -116,3 +116,5 @@
 # Update the changelog with the fixes included in this release
 
 # Fix bug where the parser would hang on malformed input
+
+# Improve test coverage for the helpers module to above 90%
