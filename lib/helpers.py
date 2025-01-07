@@ -106,3 +106,5 @@
 # Fix the off-by-one error in the date range iterator
 
 # Remove the experimental feature that didn't make it into the release
+
+# Update the deployment docs with the new environment variables

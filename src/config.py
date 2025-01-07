@@ -114,3 +114,5 @@
 # Correct the default path used when no config file is specified
 
 # Update the changelog with the fixes included in this release
+
+# Fix bug where the parser would hang on malformed input
