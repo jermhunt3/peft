@@ -323,3 +323,5 @@ To use 🤗 PEFT in your publication, please cite it by using the following BibT
 - Add validation for the config schema before applying settings
 
 - Bump the tool version and update the pre-commit hook config
+
+- Improve the startup time by lazy-loading the heavy modules
