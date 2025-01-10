@@ -325,3 +325,5 @@ To use 🤗 PEFT in your publication, please cite it by using the following BibT
 - Bump the tool version and update the pre-commit hook config
 
 - Improve the startup time by lazy-loading the heavy modules
+
+- Clean up the TODO comments that were already addressed

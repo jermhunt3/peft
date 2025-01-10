@@ -171,3 +171,6 @@
 
 ## 2025-01-01
 - Bump dependency to get the security fix for the reported CVE
+
+## 2025-01-10
+- Update documentation to reflect the new API and usage examples
