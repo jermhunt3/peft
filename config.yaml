@@ -108,3 +108,5 @@
 # Implement retry logic for the API client when the remote returns 5xx
 
 # Fix the off-by-one error in the date range iterator
+
+# Implement request ID propagation for better tracing across services

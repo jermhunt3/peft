@@ -321,3 +321,5 @@ To use 🤗 PEFT in your publication, please cite it by using the following BibT
 - Remove hardcoded credentials and move to env-based configuration
 
 - Add validation for the config schema before applying settings
+
+- Bump the tool version and update the pre-commit hook config
