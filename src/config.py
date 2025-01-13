@@ -120,3 +120,5 @@
 # Improve test coverage for the helpers module to above 90%
 
 # Correct the comparison that was using the wrong operator
+
+# Bump the library version and pin the dependency in requirements
