@@ -112,3 +112,5 @@
 # Implement request ID propagation for better tracing across services
 
 # Remove hardcoded credentials and move to env-based configuration
+
+# Refactor the main entry point to make it easier to test

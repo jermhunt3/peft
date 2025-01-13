@@ -118,3 +118,5 @@
 # Add a unit test for the edge case when the list is empty
 
 # Remove the deprecated wrapper and use the library API directly
+
+# Update the contributing guide with the new review process

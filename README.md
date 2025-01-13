@@ -327,3 +327,5 @@ To use 🤗 PEFT in your publication, please cite it by using the following BibT
 - Improve the startup time by lazy-loading the heavy modules
 
 - Clean up the TODO comments that were already addressed
+
+- Correct the timestamp format to use ISO 8601 for consistency
