@@ -329,3 +329,5 @@ To use 🤗 PEFT in your publication, please cite it by using the following BibT
 - Clean up the TODO comments that were already addressed
 
 - Correct the timestamp format to use ISO 8601 for consistency
+
+- Refactor the client to use async context manager for the session
