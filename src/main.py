@@ -120,3 +120,5 @@
 # Remove the deprecated wrapper and use the library API directly
 
 # Update the contributing guide with the new review process
+
+# Adjust the batch size to reduce memory usage on large inputs

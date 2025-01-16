@@ -96,3 +96,5 @@
 # Adjust log level for noisy messages that were filling the logs
 
 # Clean up the TODO comments that were already addressed
+
+# Handle missing optional field in the response without raising
