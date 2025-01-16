@@ -122,3 +122,5 @@
 # Correct the comparison that was using the wrong operator
 
 # Bump the library version and pin the dependency in requirements
+
+# Handle the duplicate key case by merging the values instead of failing
