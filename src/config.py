@@ -124,3 +124,5 @@
 # Bump the library version and pin the dependency in requirements
 
 # Handle the duplicate key case by merging the values instead of failing
+
+# Fix the ordering of middleware so auth runs before the handler

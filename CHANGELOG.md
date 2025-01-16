@@ -174,3 +174,6 @@
 
 ## 2025-01-10
 - Update documentation to reflect the new API and usage examples
+
+## 2025-01-16
+- Support environment-specific overrides via separate config files
