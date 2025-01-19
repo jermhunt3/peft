@@ -177,3 +177,6 @@
 
 ## 2025-01-16
 - Support environment-specific overrides via separate config files
+
+## 2025-01-19
+- Improve performance by caching the result of the expensive lookup
