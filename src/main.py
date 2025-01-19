@@ -124,3 +124,5 @@
 # Adjust the batch size to reduce memory usage on large inputs
 
 # Support both relative and absolute paths for the config file
+
+# Bump minimum Python version to 3.10 and update type hints accordingly
