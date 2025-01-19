@@ -98,3 +98,5 @@
 # Clean up the TODO comments that were already addressed
 
 # Handle missing optional field in the response without raising
+
+# Handle the partial write case and retry the remaining bytes

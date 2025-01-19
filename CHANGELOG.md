@@ -180,3 +180,6 @@
 
 ## 2025-01-19
 - Improve performance by caching the result of the expensive lookup
+
+## 2025-01-19
+- Handle the duplicate key case by merging the values instead of failing
