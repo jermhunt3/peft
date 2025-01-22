@@ -116,3 +116,5 @@
 # Add a unit test for the edge case when the list is empty
 
 # Simplify the dependency injection so it's easier to mock in tests
+
+# Adjust the batch size to reduce memory usage on large inputs

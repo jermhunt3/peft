@@ -331,3 +331,5 @@ To use 🤗 PEFT in your publication, please cite it by using the following BibT
 - Correct the timestamp format to use ISO 8601 for consistency
 
 - Refactor the client to use async context manager for the session
+
+- Improve error message when the required env var is not set
