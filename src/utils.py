@@ -100,3 +100,5 @@
 # Handle missing optional field in the response without raising
 
 # Handle the partial write case and retry the remaining bytes
+
+# Improve the setup script to check for required tools before running
