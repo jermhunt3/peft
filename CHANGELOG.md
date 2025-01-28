@@ -183,3 +183,6 @@
 
 ## 2025-01-19
 - Handle the duplicate key case by merging the values instead of failing
+
+## 2025-01-28
+- Support optional config file path via env var for easier deployment

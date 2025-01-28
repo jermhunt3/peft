@@ -118,3 +118,5 @@
 # Simplify the dependency injection so it's easier to mock in tests
 
 # Adjust the batch size to reduce memory usage on large inputs
+
+# Support optional config file path via env var for easier deployment

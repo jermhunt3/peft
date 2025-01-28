@@ -130,3 +130,5 @@
 # Add proper error handling for invalid config so the app doesn't crash on startup
 
 # Remove the deprecated wrapper and use the library API directly
+
+# Improve the default config so it works out of the box for dev
