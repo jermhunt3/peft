@@ -116,3 +116,5 @@
 # Refactor the main entry point to make it easier to test
 
 # Simplify the config merge logic so overrides are predictable
+
+# Implement a small in-memory cache for the config to avoid re-reading

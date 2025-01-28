@@ -186,3 +186,6 @@
 
 ## 2025-01-28
 - Support optional config file path via env var for easier deployment
+
+## 2025-01-28
+- Refactor the client to use async context manager for the session
