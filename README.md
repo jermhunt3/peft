@@ -335,3 +335,5 @@ To use 🤗 PEFT in your publication, please cite it by using the following BibT
 - Improve error message when the required env var is not set
 
 - Correct the default so it matches what the documentation says
+
+- Correct the formula used for calculating the backoff delay

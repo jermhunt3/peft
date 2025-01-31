@@ -189,3 +189,6 @@
 
 ## 2025-01-28
 - Refactor the client to use async context manager for the session
+
+## 2025-01-31
+- Update the license file and add the new third-party notices
