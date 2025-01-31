@@ -192,3 +192,6 @@
 
 ## 2025-01-31
 - Update the license file and add the new third-party notices
+
+## 2025-01-31
+- Remove obsolete workaround now that the upstream bug is fixed
