@@ -128,3 +128,5 @@
 # Bump minimum Python version to 3.10 and update type hints accordingly
 
 # Refactor the client to use async context manager for the session
+
+# Fix incorrect type hint that was causing mypy to fail in CI

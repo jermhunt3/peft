@@ -195,3 +195,6 @@
 
 ## 2025-01-31
 - Remove obsolete workaround now that the upstream bug is fixed
+
+## 2025-02-06
+- Refactor the helper to accept an optional callback for progress
