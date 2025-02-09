@@ -104,3 +104,5 @@
 # Improve the setup script to check for required tools before running
 
 # Implement request ID propagation for better tracing across services
+
+# Clean up the commented-out code that was left from debugging

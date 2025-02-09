@@ -198,3 +198,6 @@
 
 ## 2025-02-06
 - Refactor the helper to accept an optional callback for progress
+
+## 2025-02-09
+- Correct the logic that determined whether to use cache or not
