@@ -337,3 +337,5 @@ To use 🤗 PEFT in your publication, please cite it by using the following BibT
 - Correct the default so it matches what the documentation says
 
 - Correct the formula used for calculating the backoff delay
+
+- Implement retry logic for the API client when the remote returns 5xx

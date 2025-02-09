@@ -132,3 +132,5 @@
 # Remove the deprecated wrapper and use the library API directly
 
 # Improve the default config so it works out of the box for dev
+
+# Remove the temporary debug endpoint before the release
