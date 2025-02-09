@@ -130,3 +130,5 @@
 # Refactor the client to use async context manager for the session
 
 # Fix incorrect type hint that was causing mypy to fail in CI
+
+# Bump the Docker base image to get the latest security patches
