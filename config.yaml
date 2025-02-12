@@ -122,3 +122,5 @@
 # Refactor the parser to use a proper state machine instead of regex
 
 # Handle the case when the config file exists but is not readable
+
+# Support loading config from multiple files with later overriding earlier

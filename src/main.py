@@ -134,3 +134,5 @@
 # Bump the Docker base image to get the latest security patches
 
 # Implement proper cleanup of resources when the process receives SIGTERM
+
+# Correct the timestamp format to use ISO 8601 for consistency
