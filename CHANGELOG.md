@@ -201,3 +201,6 @@
 
 ## 2025-02-09
 - Correct the logic that determined whether to use cache or not
+
+## 2025-02-12
+- Implement a small in-memory cache for the config to avoid re-reading
