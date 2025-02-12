@@ -132,3 +132,5 @@
 # Fix incorrect type hint that was causing mypy to fail in CI
 
 # Bump the Docker base image to get the latest security patches
+
+# Implement proper cleanup of resources when the process receives SIGTERM

@@ -134,3 +134,5 @@
 # Improve the default config so it works out of the box for dev
 
 # Remove the temporary debug endpoint before the release
+
+# Refactor the helper to accept an optional callback for progress

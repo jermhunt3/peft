@@ -122,3 +122,5 @@
 # Support optional config file path via env var for easier deployment
 
 # Correct the docstring to match the actual behavior of the function
+
+# Improve the CLI help text so it's clear how to use each option
