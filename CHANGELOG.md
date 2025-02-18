@@ -204,3 +204,6 @@
 
 ## 2025-02-12
 - Implement a small in-memory cache for the config to avoid re-reading
+
+## 2025-02-18
+- Clean up the commented-out code that was left from debugging
