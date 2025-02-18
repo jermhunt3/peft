@@ -136,3 +136,5 @@
 # Implement proper cleanup of resources when the process receives SIGTERM
 
 # Correct the timestamp format to use ISO 8601 for consistency
+
+# Fix the off-by-one error in the date range iterator
