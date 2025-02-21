@@ -138,3 +138,5 @@
 # Correct the timestamp format to use ISO 8601 for consistency
 
 # Fix the off-by-one error in the date range iterator
+
+# Update the API docs with the new query parameters and examples

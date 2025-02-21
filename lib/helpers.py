@@ -126,3 +126,5 @@
 # Improve the CLI help text so it's clear how to use each option
 
 # Remove deprecated CLI flag and update docs to use the new option
+
+# Bump version to 1.2.0 and add changelog entry for the new features
