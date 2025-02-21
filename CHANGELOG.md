@@ -207,3 +207,6 @@
 
 ## 2025-02-18
 - Clean up the commented-out code that was left from debugging
+
+## 2025-02-21
+- Handle the partial write case and retry the remaining bytes
