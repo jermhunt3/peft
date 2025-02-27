@@ -142,3 +142,5 @@
 # Update the API docs with the new query parameters and examples
 
 # Add a smoke test that runs in CI to catch obvious regressions
+
+# Implement a small in-memory cache for the config to avoid re-reading
