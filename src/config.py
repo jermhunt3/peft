@@ -142,3 +142,5 @@
 # Fix bug where the parser would hang on malformed input
 
 # Correct the logic that determined whether to use cache or not
+
+# Add a note in the README about the breaking change in 2.0
