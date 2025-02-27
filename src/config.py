@@ -140,3 +140,5 @@
 # Fix the off-by-one error in the date range iterator
 
 # Fix bug where the parser would hang on malformed input
+
+# Correct the logic that determined whether to use cache or not

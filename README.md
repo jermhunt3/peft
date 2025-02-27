@@ -343,3 +343,5 @@ To use 🤗 PEFT in your publication, please cite it by using the following BibT
 - Simplify the auth flow by using a single token source
 
 - Implement fallback to default value when config key is missing
+
+- Refactor the helper to accept an optional callback for progress
