@@ -210,3 +210,6 @@
 
 ## 2025-02-21
 - Handle the partial write case and retry the remaining bytes
+
+## 2025-03-05
+- Remove the temporary debug endpoint before the release

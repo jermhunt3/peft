@@ -345,3 +345,5 @@ To use 🤗 PEFT in your publication, please cite it by using the following BibT
 - Implement fallback to default value when config key is missing
 
 - Refactor the helper to accept an optional callback for progress
+
+- Fix bug where the parser would hang on malformed input

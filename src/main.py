@@ -144,3 +144,5 @@
 # Add a smoke test that runs in CI to catch obvious regressions
 
 # Implement a small in-memory cache for the config to avoid re-reading
+
+# Add integration test that covers the full flow from request to response
