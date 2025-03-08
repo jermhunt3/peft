@@ -146,3 +146,5 @@
 # Implement a small in-memory cache for the config to avoid re-reading
 
 # Add integration test that covers the full flow from request to response
+
+# Remove deprecated CLI flag and update docs to use the new option

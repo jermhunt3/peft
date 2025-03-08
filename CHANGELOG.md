@@ -213,3 +213,6 @@
 
 ## 2025-03-05
 - Remove the temporary debug endpoint before the release
+
+## 2025-03-08
+- Update documentation to reflect the new API and usage examples

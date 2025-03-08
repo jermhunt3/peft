@@ -347,3 +347,5 @@ To use 🤗 PEFT in your publication, please cite it by using the following BibT
 - Refactor the helper to accept an optional callback for progress
 
 - Fix bug where the parser would hang on malformed input
+
+- Update the API docs with the new query parameters and examples
