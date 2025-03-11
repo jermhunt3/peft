@@ -130,3 +130,5 @@
 # Implement fallback to default value when config key is missing
 
 # Handle connection reset by the peer without crashing the worker
+
+# Add integration test that covers the full flow from request to response

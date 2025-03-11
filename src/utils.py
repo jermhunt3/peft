@@ -108,3 +108,5 @@
 # Clean up the commented-out code that was left from debugging
 
 # Correct the timestamp format to use ISO 8601 for consistency
+
+# Simplify error messages so they are actionable for the end user
