@@ -128,3 +128,5 @@
 # Fix incorrect type hint that was causing mypy to fail in CI
 
 # Implement fallback to default value when config key is missing
+
+# Handle connection reset by the peer without crashing the worker
