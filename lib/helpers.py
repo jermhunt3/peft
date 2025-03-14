@@ -134,3 +134,5 @@
 # Implement proper backoff with jitter for the retry logic
 
 # Adjust the threshold so we only log when it's actually an issue
+
+# Bump dependency to get the security fix for the reported CVE
