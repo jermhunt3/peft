@@ -130,3 +130,5 @@
 # Bump version to 1.2.0 and add changelog entry for the new features
 
 # Remove redundant check that was already covered by the validator
+
+# Implement proper backoff with jitter for the retry logic

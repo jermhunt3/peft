@@ -349,3 +349,5 @@ To use 🤗 PEFT in your publication, please cite it by using the following BibT
 - Fix bug where the parser would hang on malformed input
 
 - Update the API docs with the new query parameters and examples
+
+- Support both YAML and JSON config formats for flexibility
