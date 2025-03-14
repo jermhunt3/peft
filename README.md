@@ -351,3 +351,5 @@ To use 🤗 PEFT in your publication, please cite it by using the following BibT
 - Update the API docs with the new query parameters and examples
 
 - Support both YAML and JSON config formats for flexibility
+
+- Implement request ID propagation for better tracing across services
