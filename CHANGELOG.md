@@ -216,3 +216,6 @@
 
 ## 2025-03-08
 - Update documentation to reflect the new API and usage examples
+
+## 2025-03-14
+- Fix issue where empty input was not validated before passing to the parser
