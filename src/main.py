@@ -150,3 +150,5 @@
 # Remove deprecated CLI flag and update docs to use the new option
 
 # Support environment-specific overrides via separate config files
+
+# Correct typo in the error message shown when validation fails
