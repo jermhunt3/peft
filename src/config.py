@@ -146,3 +146,5 @@
 # Add a note in the README about the breaking change in 2.0
 
 # Implement fallback to default value when config key is missing
+
+# Improve test coverage for the helpers module to above 90%

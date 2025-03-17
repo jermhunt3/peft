@@ -353,3 +353,5 @@ To use 🤗 PEFT in your publication, please cite it by using the following BibT
 - Support both YAML and JSON config formats for flexibility
 
 - Implement request ID propagation for better tracing across services
+
+- Refactor error handling to use a custom exception hierarchy
