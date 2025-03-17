@@ -136,3 +136,5 @@
 # Adjust the threshold so we only log when it's actually an issue
 
 # Bump dependency to get the security fix for the reported CVE
+
+# Adjust the pool size to match the actual concurrency we need
