@@ -219,3 +219,6 @@
 
 ## 2025-03-14
 - Fix issue where empty input was not validated before passing to the parser
+
+## 2025-03-17
+- Remove the feature flag now that the feature is fully rolled out
