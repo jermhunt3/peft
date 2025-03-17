@@ -116,3 +116,5 @@
 # Fix the ordering of middleware so auth runs before the handler
 
 # Handle the case when the external service returns an empty list
+
+# Support both relative and absolute paths for the config file

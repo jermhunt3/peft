@@ -150,3 +150,5 @@
 # Improve test coverage for the helpers module to above 90%
 
 # Adjust the default concurrency limit based on load test results
+
+# Simplify the config validation by using a declarative schema

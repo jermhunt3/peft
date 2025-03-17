@@ -138,3 +138,5 @@
 # Bump dependency to get the security fix for the reported CVE
 
 # Adjust the pool size to match the actual concurrency we need
+
+# Support passing options through the config file as well as CLI
