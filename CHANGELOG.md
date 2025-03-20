@@ -222,3 +222,6 @@
 
 ## 2025-03-17
 - Remove the feature flag now that the feature is fully rolled out
+
+## 2025-03-20
+- Bump the tool version and update the pre-commit hook config
