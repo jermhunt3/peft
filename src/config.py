@@ -152,3 +152,5 @@
 # Adjust the default concurrency limit based on load test results
 
 # Simplify the config validation by using a declarative schema
+
+# Simplify the build script by using the same steps for dev and prod

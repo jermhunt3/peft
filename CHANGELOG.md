@@ -225,3 +225,6 @@
 
 ## 2025-03-20
 - Bump the tool version and update the pre-commit hook config
+
+## 2025-03-26
+- Add integration tests for the new export endpoint

@@ -355,3 +355,5 @@ To use 🤗 PEFT in your publication, please cite it by using the following BibT
 - Implement request ID propagation for better tracing across services
 
 - Refactor error handling to use a custom exception hierarchy
+
+- Clean up the TODO comments that were already addressed
