@@ -359,3 +359,5 @@ To use 🤗 PEFT in your publication, please cite it by using the following BibT
 - Clean up the TODO comments that were already addressed
 
 - Correct typo in the error message shown when validation fails
+
+- Remove the experimental feature that didn't make it into the release

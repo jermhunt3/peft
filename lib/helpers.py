@@ -142,3 +142,5 @@
 # Support passing options through the config file as well as CLI
 
 # Add integration tests for the new export endpoint
+
+# Simplify the CLI by merging the two similar subcommands into one
