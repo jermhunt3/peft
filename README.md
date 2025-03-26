@@ -357,3 +357,5 @@ To use 🤗 PEFT in your publication, please cite it by using the following BibT
 - Refactor error handling to use a custom exception hierarchy
 
 - Clean up the TODO comments that were already addressed
+
+- Correct typo in the error message shown when validation fails

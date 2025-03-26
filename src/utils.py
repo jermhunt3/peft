@@ -120,3 +120,5 @@
 # Support both relative and absolute paths for the config file
 
 # Adjust the pool size to match the actual concurrency we need
+
+# Update README with installation steps and environment variable documentation
