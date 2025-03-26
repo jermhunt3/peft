@@ -152,3 +152,5 @@
 # Support environment-specific overrides via separate config files
 
 # Correct typo in the error message shown when validation fails
+
+# Simplify the main loop by extracting request handling into a dedicated function
