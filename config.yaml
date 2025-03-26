@@ -140,3 +140,5 @@
 # Clean up the formatting and run the linter on the changed files
 
 # Improve the default config so it works out of the box for dev
+
+# Implement basic rate limiting to avoid overwhelming the downstream service

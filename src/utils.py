@@ -118,3 +118,5 @@
 # Handle the case when the external service returns an empty list
 
 # Support both relative and absolute paths for the config file
+
+# Adjust the pool size to match the actual concurrency we need
