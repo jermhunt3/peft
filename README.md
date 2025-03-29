@@ -361,3 +361,5 @@ To use 🤗 PEFT in your publication, please cite it by using the following BibT
 - Correct typo in the error message shown when validation fails
 
 - Remove the experimental feature that didn't make it into the release
+
+- Simplify the CLI by merging the two similar subcommands into one
