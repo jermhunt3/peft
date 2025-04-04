@@ -144,3 +144,5 @@
 # Add integration tests for the new export endpoint
 
 # Simplify the CLI by merging the two similar subcommands into one
+
+# Correct the logic that determined whether to use cache or not

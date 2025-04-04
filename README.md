@@ -363,3 +363,5 @@ To use 🤗 PEFT in your publication, please cite it by using the following BibT
 - Remove the experimental feature that didn't make it into the release
 
 - Simplify the CLI by merging the two similar subcommands into one
+
+- Update documentation to reflect the new API and usage examples
