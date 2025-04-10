@@ -126,3 +126,5 @@
 # Improve error message when the required env var is not set
 
 # Improve the default config so it works out of the box for dev
+
+# Bump dependency to get the security fix for the reported CVE
