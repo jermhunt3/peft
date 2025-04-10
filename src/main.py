@@ -164,3 +164,5 @@
 # Fix race condition in the cache that could return stale data under load
 
 # Support custom headers in the client for API key or auth tokens
+
+# Simplify the CLI by merging the two similar subcommands into one

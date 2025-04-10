@@ -367,3 +367,5 @@ To use 🤗 PEFT in your publication, please cite it by using the following BibT
 - Update documentation to reflect the new API and usage examples
 
 - Remove the temporary debug endpoint before the release
+
+- Support passing secrets via a separate file for security

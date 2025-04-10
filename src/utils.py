@@ -128,3 +128,5 @@
 # Improve the default config so it works out of the box for dev
 
 # Bump dependency to get the security fix for the reported CVE
+
+# Support both relative and absolute paths for the config file
