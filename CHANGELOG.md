@@ -228,3 +228,6 @@
 
 ## 2025-03-26
 - Add integration tests for the new export endpoint
+
+## 2025-04-10
+- Refactor config loading into a separate module for better testability
