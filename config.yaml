@@ -150,3 +150,5 @@
 # Adjust the batch size to reduce memory usage on large inputs
 
 # Correct typo in the error message shown when validation fails
+
+# Add proper error handling for invalid config so the app doesn't crash on startup

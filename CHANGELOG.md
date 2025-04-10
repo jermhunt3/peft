@@ -231,3 +231,6 @@
 
 ## 2025-04-10
 - Refactor config loading into a separate module for better testability
+
+## 2025-04-10
+- Adjust the default concurrency limit based on load test results
