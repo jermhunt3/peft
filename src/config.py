@@ -158,3 +158,5 @@
 # Update README with installation steps and environment variable documentation
 
 # Update the changelog with the fixes included in this release
+
+# Adjust the threshold so we only log when it's actually an issue

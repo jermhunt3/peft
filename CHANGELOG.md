@@ -234,3 +234,6 @@
 
 ## 2025-04-10
 - Adjust the default concurrency limit based on load test results
+
+## 2025-04-13
+- Implement basic rate limiting to avoid overwhelming the downstream service
