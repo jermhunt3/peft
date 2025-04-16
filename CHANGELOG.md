@@ -237,3 +237,6 @@
 
 ## 2025-04-13
 - Implement basic rate limiting to avoid overwhelming the downstream service
+
+## 2025-04-16
+- Implement proper backoff with jitter for the retry logic

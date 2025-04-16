@@ -369,3 +369,5 @@ To use 🤗 PEFT in your publication, please cite it by using the following BibT
 - Remove the temporary debug endpoint before the release
 
 - Support passing secrets via a separate file for security
+
+- Handle timeout gracefully and return a clear error to the caller
