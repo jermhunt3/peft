@@ -371,3 +371,5 @@ To use 🤗 PEFT in your publication, please cite it by using the following BibT
 - Support passing secrets via a separate file for security
 
 - Handle timeout gracefully and return a clear error to the caller
+
+- Refactor the data layer to separate read and write paths

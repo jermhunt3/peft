@@ -160,3 +160,5 @@
 # Update the changelog with the fixes included in this release
 
 # Adjust the threshold so we only log when it's actually an issue
+
+# Refactor config loading into a separate module for better testability
