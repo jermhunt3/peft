@@ -150,3 +150,5 @@
 # Clean up the TODO comments that were already addressed
 
 # Adjust buffer size for the stream reader to reduce memory usage
+
+# Handle the case when the external service returns an empty list

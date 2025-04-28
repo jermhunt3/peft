@@ -130,3 +130,5 @@
 # Bump dependency to get the security fix for the reported CVE
 
 # Support both relative and absolute paths for the config file
+
+# Handle the partial write case and retry the remaining bytes
