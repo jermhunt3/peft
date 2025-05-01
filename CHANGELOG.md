@@ -240,3 +240,6 @@
 
 ## 2025-04-16
 - Implement proper backoff with jitter for the retry logic
+
+## 2025-05-01
+- Remove hardcoded credentials and move to env-based configuration
