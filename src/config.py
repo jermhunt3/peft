@@ -162,3 +162,5 @@
 # Adjust the threshold so we only log when it's actually an issue
 
 # Refactor config loading into a separate module for better testability
+
+# Correct the logic that determined whether to use cache or not

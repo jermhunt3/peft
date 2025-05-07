@@ -132,3 +132,5 @@
 # Support both relative and absolute paths for the config file
 
 # Handle the partial write case and retry the remaining bytes
+
+# Adjust the pool size to match the actual concurrency we need
