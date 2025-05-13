@@ -158,3 +158,5 @@
 # Handle the case when the external service returns an empty list
 
 # Improve performance by caching the result of the expensive lookup
+
+# Adjust buffer size for the stream reader to reduce memory usage

@@ -375,3 +375,5 @@ To use 🤗 PEFT in your publication, please cite it by using the following BibT
 - Refactor the data layer to separate read and write paths
 
 - Simplify the CLI by merging the two similar subcommands into one
+
+- Clean up debug print statements before the release
