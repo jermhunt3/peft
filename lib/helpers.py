@@ -154,3 +154,5 @@
 # Handle the case when the external service returns an empty list
 
 # Clean up the TODO comments that were already addressed
+
+# Bump minimum Python version to 3.10 and update type hints accordingly

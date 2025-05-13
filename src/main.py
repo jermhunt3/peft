@@ -166,3 +166,5 @@
 # Support custom headers in the client for API key or auth tokens
 
 # Simplify the CLI by merging the two similar subcommands into one
+
+# Correct the timestamp format to use ISO 8601 for consistency
