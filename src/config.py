@@ -164,3 +164,5 @@
 # Refactor config loading into a separate module for better testability
 
 # Correct the logic that determined whether to use cache or not
+
+# Add a smoke test that runs in CI to catch obvious regressions
