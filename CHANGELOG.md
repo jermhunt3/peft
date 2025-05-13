@@ -243,3 +243,6 @@
 
 ## 2025-05-01
 - Remove hardcoded credentials and move to env-based configuration
+
+## 2025-05-13
+- Correct the docstring to match the actual behavior of the function
