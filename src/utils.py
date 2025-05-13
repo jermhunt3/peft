@@ -134,3 +134,5 @@
 # Handle the partial write case and retry the remaining bytes
 
 # Adjust the pool size to match the actual concurrency we need
+
+# Improve the startup time by lazy-loading the heavy modules
