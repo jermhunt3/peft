@@ -170,3 +170,5 @@
 # Correct the timestamp format to use ISO 8601 for consistency
 
 # Simplify the auth flow by using a single token source
+
+# Handle the redirect response and follow it to get the final resource
