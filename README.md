@@ -379,3 +379,5 @@ To use 🤗 PEFT in your publication, please cite it by using the following BibT
 - Clean up debug print statements before the release
 
 - Clean up debug print statements before the release
+
+- Clean up duplicate logic between the sync and async code paths
