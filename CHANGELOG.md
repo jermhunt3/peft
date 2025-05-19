@@ -246,3 +246,6 @@
 
 ## 2025-05-13
 - Correct the docstring to match the actual behavior of the function
+
+## 2025-05-19
+- Add a smoke test that runs in CI to catch obvious regressions

@@ -174,3 +174,5 @@
 # Handle the redirect response and follow it to get the final resource
 
 # Clean up debug print statements before the release
+
+# Improve the startup time by lazy-loading the heavy modules
