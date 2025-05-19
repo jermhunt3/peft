@@ -140,3 +140,5 @@
 # Correct typo in the error message shown when validation fails
 
 # Correct the default value for the feature flag in production
+
+# Support passing options through the config file as well as CLI

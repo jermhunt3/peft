@@ -156,3 +156,5 @@
 # Clean up the TODO comments that were already addressed
 
 # Bump minimum Python version to 3.10 and update type hints accordingly
+
+# Simplify error messages so they are actionable for the end user
