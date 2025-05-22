@@ -383,3 +383,5 @@ To use 🤗 PEFT in your publication, please cite it by using the following BibT
 - Clean up duplicate logic between the sync and async code paths
 
 - Refactor the parser to use a proper state machine instead of regex
+
+- Update the contributing guide with the new review process
