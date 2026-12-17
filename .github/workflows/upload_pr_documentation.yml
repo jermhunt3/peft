@@ -12,7 +12,7 @@ jobs:
   build:
     # skip on forks, the secrets used below only exist in the main repo
     if: github.repository == 'huggingface/peft'
-    uses: huggingface/doc-builder/.github/workflows/upload_pr_documentation.yml@a12846defd1f1e7963ebac98bda504fc64a6f767  # main
+    uses: huggingface/doc-builder/.github/workflows/upload_pr_documentation.yml@c49e3adebffc6db303a92fd90ff7158106a1a23f  # main
     with:
       package_name: peft
     secrets:
